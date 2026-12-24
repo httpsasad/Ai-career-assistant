@@ -63,6 +63,25 @@ AI Interview Preparation
 
 These visuals represent the application UI and feature flow implemented in the project and are included to make the repository easier to understand at a glance.
 
+## Screenshots
+
+> Captured locally with a demo account and a synthetic demo resume, using the app's offline fallback responses (no LLM API key configured).
+
+![Dashboard with demo resume and ATS activity](screenshots/dashboard.png)
+*Dashboard (demo account and demo data).*
+
+![Analyze Resume upload form](screenshots/upload-resume.png)
+*Resume upload and optional job-description form.*
+
+![Analysis results with ATS score, skills match and suggestions](screenshots/analysis-result.png)
+*Analysis result for a demo resume — offline fallback suggestions, no LLM key.*
+
+![Interview preparation questions with answer tips](screenshots/interview-prep.png)
+*Interview prep questions (offline fallback, no LLM key).*
+
+![Cover letter generator with demo company and generated letter](screenshots/cover-letter.png)
+*Cover-letter generator with demo data — offline fallback text, no LLM key.*
+
 ✨ Key Features
 
 📄 AI Resume Analysis
@@ -826,23 +845,7 @@ Rate limiting and API observability
 
 Background task processing for heavy AI workloads
 
-📸 Suggested GitHub Screenshots
 
-For a professional repository, add screenshots such as:
-
-docs/
-├── dashboard.png
-├── resume-analysis.png
-├── job-matching.png
-├── cover-letter.png
-├── interview-prep.png
-└── architecture.png
-
-Then reference them in this README:
-
-![Dashboard](docs/dashboard.png)
-
-A short demo GIF or project video is also highly recommended.
 
 🏆 Why This Project Stands Out
 
